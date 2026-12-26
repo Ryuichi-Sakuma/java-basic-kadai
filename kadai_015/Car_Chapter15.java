@@ -7,6 +7,7 @@ public class Car_Chapter15 {
 
     //ギアの値により速度を変える
     public void changeGear(int changeGear) {      
+    	int oldGear = gear;      // 変更前のギアを一旦退避させておく
     	gear = changeGear;
     	switch (gear) {
         case 1:
@@ -28,11 +29,12 @@ public class Car_Chapter15 {
             speed = 10;
             break;
     	}
+    	// ギアチェンジのメッセージを表示
+        System.out.println("ギア" + oldGear + "から" + gear + "に切り替えました");
     }
  // ギアチェンジ後の速度を表示する
     public void run() {
-    	System.out.println("ギア" + gear +"に設定されています。");
-        System.out.println("時速" + speed + "kmで走行中です。");
+         System.out.println("速度は時速" + speed + "kmです。");
     }    
 
 }
