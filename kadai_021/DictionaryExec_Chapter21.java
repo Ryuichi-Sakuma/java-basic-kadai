@@ -7,10 +7,7 @@ public class DictionaryExec_Chapter21 {
 
         String[] words = {"apple", "banana", "grape", "orange"};
 
-        for (String word : words) {
-            dictionary.searchMean(word);
-        }
-
+         dictionary.searchMean(words);
 	}
 
 }
